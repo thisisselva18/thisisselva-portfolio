@@ -83,6 +83,7 @@
     - Lenis isn't used on touch, so on phones the string tip and year bar follow the native scroll directly.
   - **Merged and live (4 Nov 2026):** rebased onto main (dropping the duplicate YouTube-note commit), fast-forwarded, pushed; the branch is deleted.
   - **More of the user's words (4 Nov 2026, `extras.lineOverrides`, all live):** "One life, tons of stories to tell." → "CSE undergrad IRL"; "Storyteller by heart." → "Storyteller at heart." (still the Heart face); "Ran socials and marketing for Homebrew." → "Running socials and marketing for Homebrew.". The script is unchanged; drop these if it's re-exported with them. Offered, not done: widen the head's top-left corner box so "CSE undergrad IRL" sits on one line on a laptop (it wraps as "CSE" / "undergrad IRL").
+- [x] **Bengaluru Systems numbers (user, 1 Dec 2026):** 120K+ → 165K+ impressions, 1.2K+ → 1.3K+ followers, in the headline, the circled extra line and the note paragraph. All in extras.ts (`lineOverrides`, new `statOverrides` for the circled stat, `extraLines`, `paragraphOverrides`); the script is unchanged, so drop these if it's re-exported with the new numbers. Checked at 1440 and 390. Committed and pushed (user OK). /kit's StatCallout sample still shows the script's "120K+" (kit only).
 - [ ] Phase 6: The intro (story mode only)
 - [ ] Phase 7: Story mode
 - [ ] Phase 8: Media and speed

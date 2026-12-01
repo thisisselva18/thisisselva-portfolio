@@ -32,6 +32,12 @@ export const extras = {
     "One life, tons of stories to tell.": "CSE undergrad IRL", // the user's words, 4 Nov 2026
     "Storyteller by heart.": "Storyteller at heart.", // the user's words, 4 Nov 2026 (still in the Heart face)
     "Ran socials and marketing for Homebrew.": "Running socials and marketing for Homebrew.", // the user's words, 4 Nov 2026 (still running it)
+    "Ten months of socials for Bengaluru Systems. 120K+ impressions.": "Ten months of socials for Bengaluru Systems. 165K+ impressions.", // the user's numbers, 1 Dec 2026
+  } as Record<string, string>,
+
+  // A scene's stat in the user's numbers instead of the script's (what gets circled), keyed by the script's stat.
+  statOverrides: {
+    "120K+": "165K+", // the user's numbers, 1 Dec 2026
   } as Record<string, string>,
 
   // Cards whose caption always shows, not only on hover (the user's picks, 3 Nov 2026).
@@ -65,6 +71,8 @@ export const extras = {
       "do.bengaluru features builders and entrepreneurs from all over Bengaluru. People who've started something and want the world to know about it. At one point the page was reaching around 3K accounts. I wanted to start an event-series called P!TCH PLEASE, but unfortunately, that never saw the light of day.",
     "This is the one I'm proudest of so far. A Homebrew x FOSS United reel, revealed in September 2026.":
       "This is the one I'm proudest of so far. A Homebrew x FOSS United advert, written, directed, edited and voiced by me, revealed in September 2026.",
+    "From January to October, that came to 120K+ impressions and 1.2K+ followers across X and LinkedIn.":
+      "From January to October, that came to 165K+ impressions and 1.3K+ followers across X and LinkedIn.", // the user's numbers, 1 Dec 2026
   } as Record<string, string>,
 
   // A sticker button under a scene part's notes (the user's words
@@ -82,7 +90,7 @@ export const extras = {
   // Extra supertitle lines under a scene's first one, in the user's words (not in the script).
   // `circle` is the bit circled in red crayon.
   extraLines: {
-    "bengaluru-systems-2026": [{ text: "1.2K+ followers", circle: "1.2K+" }],
+    "bengaluru-systems-2026": [{ text: "1.3K+ followers", circle: "1.3K+" }], // the user's numbers, 1 Dec 2026 (was 1.2K+)
     // In place of the big "3K" callout (the user's words).
     "do-bengaluru-2026": [{ text: "3K+ accounts", circle: "3K+" }],
   } as Record<string, { text: string; circle?: string }[]>,

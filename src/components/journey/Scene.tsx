@@ -225,7 +225,8 @@ export function Scene({ scene }: { scene: SceneContent }) {
                 {part.lines.map((l, i) => {
                   const line = scene.supertitles[l];
                   const heading = l === 0 ? { as: "h2" as const, id: `${scene.id}-title` } : i === 0 ? { as: "h3" as const } : { as: "p" as const };
-                  return <Supertitle key={line.text} line={line} strip circle={statInLine ? scene.stat : undefined} {...heading} className={`mx-auto lg:mx-0 ${statInLine ? FIT_STAT_LINE : ""}`} />;
+                  const stat = scene.stat && (extras.statOverrides[scene.stat] ?? scene.stat);
+                  return <Supertitle key={line.text} line={line} strip circle={statInLine ? stat : undefined} {...heading} className={`mx-auto lg:mx-0 ${statInLine ? FIT_STAT_LINE : ""}`} />;
                 })}
                 {p === 0
                   ? extras.extraLines[scene.id]?.map(({ text, circle }) => <Supertitle key={text} line={{ text }} strip circle={circle} className={`mx-auto !mt-1 lg:mx-0 ${FIT_STAT_LINE}`} />)

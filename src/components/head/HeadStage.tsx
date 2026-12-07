@@ -43,13 +43,15 @@ export function HeadStage() {
 
   return (
     <section id={head.id} aria-labelledby="head-title" className="relative z-10 pb-12 pt-10 sm:pt-16">
-      <div className="relative mx-auto max-w-[64rem] px-[2%] pb-28 pt-36 sm:pb-36 sm:pt-40">
+      <div className="relative mx-auto max-w-[64rem] px-[2%] pb-28 pt-28 sm:pb-36 sm:pt-40">
+        {/* On a phone the objects are left out: round a small screen they crowded the kid (the
+            user's call, 7 Dec 2026). The burst, the scribble and the marker note stay. */}
         <div aria-hidden>
           {objects.map((m, i) => (
             <div
               key={m.src}
               data-head-object
-              className={`absolute left-[var(--at-l)] top-[var(--at-t)] lg:left-[var(--at-lg-l)] lg:top-[var(--at-lg-t)] ${RING[i]?.w ?? "w-[14%]"}`}
+              className={`absolute hidden sm:block left-[var(--at-l)] top-[var(--at-t)] lg:left-[var(--at-lg-l)] lg:top-[var(--at-lg-t)] ${RING[i]?.w ?? "w-[14%]"}`}
               style={
                 {
                   "--at-l": `${RING[i]?.left ?? 0}%`,
